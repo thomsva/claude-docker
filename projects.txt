@@ -1,0 +1,4 @@
+# Projects whose Claude panel runs in their own container, one folder per line.
+# Only add projects you trust. Projects that are not listed run on the host, NOT isolated.
+~/Projects/ganSlop
+~/Projects/rally-dongle
