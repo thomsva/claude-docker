@@ -1,5 +1,5 @@
 # claude-docker
-Runs Claude Code in a Docker container per project, in the VSCodium panel or in a terminal. Claude sees only the project it is started in, not the rest of the home folder.
+Runs Claude Code in a Docker container per project, in the VSCodium extension panel or in a terminal. Claude sees only the project it is started in, not the rest of the home folder.
 
 | File | Purpose |
 |---|---|
@@ -11,12 +11,7 @@ Runs Claude Code in a Docker container per project, in the VSCodium panel or in 
 Each project has its own `claude-docker/Dockerfile` with the tools it needs.
 
 ## Set up a computer
-1. Install Docker (Debian):
-   ```
-   sudo apt install docker.io docker-cli docker-buildx
-   sudo usermod -aG docker $USER
-   ```
-   Log out and in again. The docker group is equivalent to root.
+1. Install Docker and do the "post installation steps" to run docker as non-root user.
 2. Clone this repository to `~/Projects/claude-docker`.
 3. Add this to the VSCodium user settings, with the path on this computer. The extension ignores it in project settings.
    ```json
