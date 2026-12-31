@@ -18,4 +18,4 @@ while read -r line <&3 || [ -n "$line" ]; do
   esac
 done 3< "$here/projects.txt"
 
-exec "$@"
+die "$cwd is not in a project listed in $here/projects.txt, so Claude was not started"
